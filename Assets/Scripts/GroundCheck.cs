@@ -19,7 +19,7 @@ public class GroundCheck : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D other)
     {
-        if (CompareTag("Ground"))
+        if (other.CompareTag("Ground"))
         {
             isGrounded = true;
         }
@@ -27,7 +27,7 @@ public class GroundCheck : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (CompareTag("Ground"))
+        if (other.CompareTag("Ground"))
         {
             isGrounded = false;
         }

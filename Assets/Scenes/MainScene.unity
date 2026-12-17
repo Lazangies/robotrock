@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 63255928}
   - component: {fileID: 63255929}
+  - component: {fileID: 63255930}
   m_Layer: 0
   m_Name: GroundCheck
   m_TagString: Untagged
@@ -197,6 +198,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.6419673}
   m_EdgeRadius: 0
+--- !u!114 &63255930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 63255927}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 875cfedce7f390848b7b85df2b062cdd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GroundCheck
+  isGrounded: 0
 --- !u!1 &133231903
 GameObject:
   m_ObjectHideFlags: 0
@@ -284,11 +298,11 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 10
+  m_Mass: 50
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
-  m_Material: {fileID: 6200000, guid: 233fd2ca760c6374f96e8f2f8b0c2ce6, type: 2}
+  m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -309,7 +323,7 @@ CapsuleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 233fd2ca760c6374f96e8f2f8b0c2ce6, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -423,15 +437,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d0468d50f7fc1048b5d5b2dc4445a42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  material0: {fileID: 6200000, guid: 233fd2ca760c6374f96e8f2f8b0c2ce6, type: 2}
+  material1: {fileID: 6200000, guid: 32ac5ebfa513e8b4ca15a24686736cd2, type: 2}
   moveVector: {x: 0, y: 0}
-  groundSpeed: 0
-  airSpeed: 0
-  speed: 10
-  groundMaxSpeed: 0
-  airMaxSpeed: 0
-  currentMaxSpeed: 0
-  jumpForce: 5
-  isGrounded: 0
+  speed: 100
+  groundMaxSpeed: 10
+  airMaxSpeed: 10
+  maxSpeed: 10
+  jumpForce: 400
+  isGrounded: 1
 --- !u!1 &1152601761
 GameObject:
   m_ObjectHideFlags: 0
@@ -598,7 +612,7 @@ GameObject:
   - component: {fileID: 2082489295}
   m_Layer: 0
   m_Name: Square
-  m_TagString: Untagged
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -671,8 +685,8 @@ Transform:
   m_GameObject: {fileID: 2082489292}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.857, y: -2.3531, z: 0}
-  m_LocalScale: {x: 21.336134, y: 2.7061, z: 1}
+  m_LocalPosition: {x: 1.7046, y: -4.2476, z: 0}
+  m_LocalScale: {x: 40.980217, y: 6.4949107, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
