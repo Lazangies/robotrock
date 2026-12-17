@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Dahlia_Idle
+    m_Hash: 693856867
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Dahlia_1
+      m_Hash: 1050090347
+      m_Sprite: {fileID: 955074083, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 955074083, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_4
+      m_Hash: 251523044
+      m_Sprite: {fileID: -21614520, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -21614520, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_7
+      m_Hash: 401915486
+      m_Sprite: {fileID: 2073046788, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2073046788, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_10
+      m_Hash: 780529898
+      m_Sprite: {fileID: -145561972, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -145561972, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_12
+      m_Hash: 9146822
+      m_Sprite: {fileID: 1061507296, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1061507296, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_13
+      m_Hash: 931963216
+      m_Sprite: {fileID: -672687807, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -672687807, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_14
+      m_Hash: 703083763
+      m_Sprite: {fileID: -1724256728, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1724256728, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_15
+      m_Hash: 518980709
+      m_Sprite: {fileID: 1267194420, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1267194420, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 8
+  - m_Name: Dahlia_Walk
+    m_Hash: 955163939
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Dahlia_0
+      m_Hash: 160443389
+      m_Sprite: {fileID: 2085287620, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2085287620, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_3
+      m_Hash: 278493767
+      m_Sprite: {fileID: 891094636, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 891094636, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_6
+      m_Hash: 552832712
+      m_Sprite: {fileID: 377300091, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 377300091, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_9
+      m_Hash: 810324825
+      m_Sprite: {fileID: -939342734, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -939342734, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 4
+  - m_Name: Dahlia_Air
+    m_Hash: 326172486
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Dahlia_2
+      m_Hash: 664685265
+      m_Sprite: {fileID: -138705449, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -138705449, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_5
+      m_Hash: 972742514
+      m_Sprite: {fileID: 673316647, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 673316647, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_8
+      m_Hash: 122397647
+      m_Sprite: {fileID: 1069020449, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1069020449, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    - m_Name: Dahlia_11
+      m_Hash: 427999356
+      m_Sprite: {fileID: -1749930423, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1749930423, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 4
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639330538997957948
+  m_Version: 1
