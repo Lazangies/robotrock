@@ -20,6 +20,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float jumpBufferWindow = 0.15f;
     [SerializeField] private float coyoteTime = 0.1f;
     
+    [SerializeField] private GameObject jumpParticles;
+    
     private float _coyoteTimeCounter;
     private float _jumpBufferCounter;
     
@@ -131,6 +133,7 @@ public class PlayerController : MonoBehaviour
     private void Jump()
     {
         _rb.linearVelocityY = jumpForce;
+        Instantiate(jumpParticles, transform.position + new Vector3(0, -0.5f, 0), Quaternion.identity);
     }
     
 

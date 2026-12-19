@@ -578,6 +578,7 @@ MonoBehaviour:
   moveVector: {x: 0, y: 0}
   jumpBufferWindow: 0.15
   coyoteTime: 0.15
+  jumpParticles: {fileID: 8385177282567138896, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
   speed: 15
   jumpForce: 32
   isGrounded: 1
@@ -3084,6 +3085,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!1001 &123856179730391186
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.4157
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.7873221
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8385177282567138896, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+      propertyPath: m_Name
+      value: JumpParticles
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -3108,3 +3166,4 @@ SceneRoots:
   - {fileID: 1152601765}
   - {fileID: 1680933255}
   - {fileID: 133231910}
+  - {fileID: 123856179730391186}
