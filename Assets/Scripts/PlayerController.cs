@@ -26,12 +26,28 @@ public class PlayerController : MonoBehaviour
     public float speed = 10f;
     public float jumpForce = 14f;
     
+    public bool isGrounded;
+    
     // public float groundMaxSpeed;
     // public float airMaxSpeed;
     // public float maxSpeed;
     
-    public bool isGrounded;
+    public static PlayerController Instance;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+        }
+        else
+        {
+            Instance = this;
+        }
+    }
+
     void Start()
     {
         _animator = GetComponent<Animator>();
@@ -46,8 +62,6 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
         moveVector = _moveAction.ReadValue<Vector2>();
-        
-        _rb.linearVelocityX = moveVector.x * speed;
         
         isGrounded =  GroundCheck.Instance.isGrounded;
         
@@ -107,6 +121,11 @@ public class PlayerController : MonoBehaviour
 
         
         AnimationState();
+    }
+
+    void FixedUpdate()
+    {
+        _rb.linearVelocityX = moveVector.x * speed;
     }
 
     private void Jump()
