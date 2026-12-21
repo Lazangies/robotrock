@@ -84,6 +84,22 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: -77420984, guid: 13ff84d594e418543975a9025369176e, type: 3}
     m_FromMain: 0
     m_EntryOverrideCount: 13
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Attack_0
+      m_Hash: 439940371
+      m_Sprite: {fileID: -7008412969330441016, guid: 586f38dde0b2cad498455db25587db38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7008412969330441016, guid: 586f38dde0b2cad498455db25587db38, type: 3}
+    - m_Name: Attack_1
+      m_Hash: 759154053
+      m_Sprite: {fileID: -7763475090823894447, guid: 586f38dde0b2cad498455db25587db38, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7763475090823894447, guid: 586f38dde0b2cad498455db25587db38, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 2
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639334810700860119
+  m_ModificationHash: 639334854076525226
   m_Version: 1

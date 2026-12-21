@@ -37,6 +37,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float boostForce = 2f;
     public int boostLevel = 1;
     public int boostCount = 5;
+    public float attackCooldown = 0.2f;
+    private bool _boosted = false;
+    private bool _canAttack = true;
     
     public static PlayerController Instance;
     
@@ -86,7 +89,7 @@ public class PlayerController : MonoBehaviour
     private void Jump()
     {
         jumpCount--;
-        
+        _boosted = false;
         _rb.linearVelocityY = jumpForce;
         if (isGrounded)
         {
@@ -125,16 +128,16 @@ public class PlayerController : MonoBehaviour
             _coyoteTimeCounter = 0f;
         }
 
-        if (_jumpAction.WasReleasedThisFrame() && _rb.linearVelocityY > 0.2)
+        if (_jumpAction.WasReleasedThisFrame() && _rb.linearVelocityY > 0.2 && !_boosted)
         {
-            _rb.linearVelocityY *= 0.1f;
+            _rb.linearVelocityY *= 0.5f;
         }
 
     }
 
     private void Attack()
     { 
-        if (_attackAction.WasPressedThisFrame())
+        if (_attackAction.WasPressedThisFrame() && _canAttack)
         {
             float angle;
             if (Mathf.Abs(attackVector.x) > Mathf.Abs(attackVector.y))
@@ -147,6 +150,8 @@ public class PlayerController : MonoBehaviour
             }
             
             Instantiate(testBox, transform.position + new Vector3(attackVector.x, attackVector.y, 0), Quaternion.Euler(0, 0, angle), transform);
+            _canAttack = false;
+            Invoke(nameof(ResetAttack), attackCooldown);
         }
     }
 
@@ -154,10 +159,16 @@ public class PlayerController : MonoBehaviour
     {
         if (boostCount > 0)
         {
+            _boosted = true;
             _rb.linearVelocityY = boostForce;
             boostCount--;
         }
         
+    }
+
+    private void ResetAttack()
+    {
+        _canAttack = true;
     }
 
 
