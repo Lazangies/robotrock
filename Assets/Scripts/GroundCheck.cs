@@ -31,6 +31,8 @@ public class GroundCheck : MonoBehaviour
         if (other.CompareTag("Ground"))
         {
             isGrounded = true;
+            PlayerController.Instance.jumpCount = PlayerController.Instance.jumpLevel;
+            PlayerController.Instance.boostCount = PlayerController.Instance.boostLevel + 1;
         }
     }
 

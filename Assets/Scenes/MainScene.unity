@@ -310,7 +310,7 @@ Rigidbody2D:
     serializedVersion: 2
     m_Bits: 0
   m_Interpolate: 1
-  m_SleepingMode: 1
+  m_SleepingMode: 0
   m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!70 &133231908
@@ -438,12 +438,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveVector: {x: 0, y: 0}
-  jumpBufferWindow: 0.15
-  coyoteTime: 0.15
-  jumpParticles: {fileID: 8385177282567138896, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
   speed: 15
   jumpForce: 32
+  jumpCount: 1
+  jumpBufferWindow: 0.15
+  coyoteTime: 0.15
   isGrounded: 1
+  jumpParticles: {fileID: 8385177282567138896, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
+  jumpRings: {fileID: 2769436876520982003, guid: 7e56c07873cf1d24aa3199ca748620ca, type: 3}
+  attackVector: {x: 0, y: 0}
+  testBox: {fileID: 8959915213360618054, guid: b2a7cf2b876671f4bbe5c81062fe5667, type: 3}
+  boostForce: 25
+  boostCount: 5
 --- !u!1 &339740944
 GameObject:
   m_ObjectHideFlags: 0
@@ -1843,63 +1849,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
---- !u!1001 &123856179730391186
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 3.4157
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.7873221
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2007250621241727383, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8385177282567138896, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
-      propertyPath: m_Name
-      value: JumpParticles
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 3ac1fe82116b4e648b35f69b2a3d35b9, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1915,4 +1864,3 @@ SceneRoots:
   - {fileID: 1152601765}
   - {fileID: 1680933255}
   - {fileID: 133231910}
-  - {fileID: 123856179730391186}

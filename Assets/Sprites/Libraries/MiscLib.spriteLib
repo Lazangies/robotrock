@@ -47,8 +47,43 @@ MonoBehaviour:
       m_Sprite: {fileID: 1766181540, guid: 027f179b7cae3e1448185ab6227b1310, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1766181540, guid: 027f179b7cae3e1448185ab6227b1310, type: 3}
+    - m_Name: jumpRing_0
+      m_Hash: 537038710
+      m_Sprite: {fileID: 7809124552584378980, guid: 13ff84d594e418543975a9025369176e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7809124552584378980, guid: 13ff84d594e418543975a9025369176e, type: 3}
+    - m_Name: jumpRing_1
+      m_Hash: 386252768
+      m_Sprite: {fileID: 1863117072, guid: 13ff84d594e418543975a9025369176e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1863117072, guid: 13ff84d594e418543975a9025369176e, type: 3}
+    - m_Name: jumpRing_2
+      m_Hash: 235728474
+      m_Sprite: {fileID: -24531883, guid: 13ff84d594e418543975a9025369176e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -24531883, guid: 13ff84d594e418543975a9025369176e, type: 3}
+    - m_Name: jumpRing_3
+      m_Hash: 957079244
+      m_Sprite: {fileID: 619996896, guid: 13ff84d594e418543975a9025369176e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 619996896, guid: 13ff84d594e418543975a9025369176e, type: 3}
+    - m_Name: jumpRing_4
+      m_Hash: 661605231
+      m_Sprite: {fileID: 2035661544, guid: 13ff84d594e418543975a9025369176e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2035661544, guid: 13ff84d594e418543975a9025369176e, type: 3}
+    - m_Name: jumpRing_5
+      m_Hash: 275282937
+      m_Sprite: {fileID: 902521638, guid: 13ff84d594e418543975a9025369176e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 902521638, guid: 13ff84d594e418543975a9025369176e, type: 3}
+    - m_Name: jumpRing_6
+      m_Hash: 157362755
+      m_Sprite: {fileID: -77420984, guid: 13ff84d594e418543975a9025369176e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -77420984, guid: 13ff84d594e418543975a9025369176e, type: 3}
     m_FromMain: 0
-    m_EntryOverrideCount: 6
+    m_EntryOverrideCount: 13
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639332991460236820
+  m_ModificationHash: 639334810700860119
   m_Version: 1
