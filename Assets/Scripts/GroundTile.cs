@@ -1,16 +1,17 @@
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
-public class GroundTile : MonoBehaviour
+[CreateAssetMenu(menuName = "Tiles/Ground Tile")]
+public class GroundTile : RuleTile
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public override bool RuleMatch(int neighbor, TileBase other)
     {
-        
-    }
+        if (neighbor == TilingRuleOutput.Neighbor.This)
+            return other is GroundTile;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        if (neighbor == TilingRuleOutput.Neighbor.NotThis)
+            return !(other is GroundTile);
+
+        return base.RuleMatch(neighbor, other);
     }
 }
