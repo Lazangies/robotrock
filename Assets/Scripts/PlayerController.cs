@@ -41,6 +41,13 @@ public class PlayerController : MonoBehaviour
     private bool _boosted = false;
     private bool _canAttack = true;
     
+    [Header("Slopes")]
+    [SerializeField] private LayerMask groundLayer;
+    [SerializeField] private float snapDistance = 0.3f;
+    private float _defaultGravity;
+    private bool _launched;
+    private bool _wasOnSurface;
+    
     public static PlayerController Instance;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -66,6 +73,7 @@ public class PlayerController : MonoBehaviour
         _jumpAction = InputSystem.actions.FindAction("Jump");
         _attackAction = InputSystem.actions.FindAction("Attack");
         _renderer = GetComponent<SpriteRenderer>();
+        _defaultGravity = _rb.gravityScale;
     }
 
     // Update is called once per frame
@@ -83,13 +91,47 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        _rb.linearVelocityX = moveVector.x * speed;
+        float move = moveVector.x * speed;
+
+        RaycastHit2D hit = Physics2D.Raycast(_collider.bounds.center, Vector2.down,
+            _collider.bounds.extents.y + snapDistance, groundLayer);
+        bool nearSurface = hit.collider != null;
+
+        bool touching = isGrounded && _collider.IsTouchingLayers(groundLayer);
+
+        // landed, even if only on an edge
+        Vector2 normal = nearSurface ? hit.normal : Vector2.up;
+        if (_launched && touching && Vector2.Dot(_rb.linearVelocity, normal) <= 0.01f)
+            _launched = false;
+
+        bool onSurface = nearSurface && !_launched;
+        bool holdStill = touching && !_launched && move == 0f;
+
+        if (holdStill)
+        {
+            _rb.linearVelocity = Vector2.zero;
+        }
+        else if (onSurface)
+        {
+            _rb.linearVelocity = -Vector2.Perpendicular(hit.normal) * move;
+        }
+        else
+        {
+            if (_wasOnSurface && !_launched && _rb.linearVelocityY > 0f)
+                _rb.linearVelocityY = 0f;
+
+            _rb.linearVelocityX = move;
+        }
+
+        _rb.gravityScale = holdStill ? 0f : _defaultGravity;
+        _wasOnSurface = onSurface;
     }
 
     private void Jump()
     {
         jumpCount--;
         _boosted = false;
+        _launched = true;
         _rb.linearVelocityY = jumpForce;
         if (isGrounded)
         {
@@ -162,6 +204,7 @@ public class PlayerController : MonoBehaviour
             _boosted = true;
             _rb.linearVelocityY = boostForce;
             boostCount--;
+            _launched = true;
         }
         
     }

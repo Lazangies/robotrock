@@ -4,6 +4,7 @@ using UnityEngine;
 public class GroundCheck : MonoBehaviour
 {
     public bool isGrounded;
+    [SerializeField] private LayerMask groundLayer;
     
     public static GroundCheck Instance;
     
@@ -20,15 +21,14 @@ public class GroundCheck : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
-    void Update()
+    private bool IsGround(Collider2D other)
     {
-        
+        return (groundLayer.value & (1 << other.gameObject.layer)) != 0;
     }
 
     private void OnTriggerStay2D(Collider2D other)
     {
-        if (other.CompareTag("Ground"))
+        if (IsGround(other))
         {
             isGrounded = true;
             PlayerController.Instance.jumpCount = PlayerController.Instance.jumpLevel;
@@ -38,7 +38,7 @@ public class GroundCheck : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (other.CompareTag("Ground"))
+        if (IsGround(other))
         {
             isGrounded = false;
         }
