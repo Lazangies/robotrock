@@ -174,7 +174,7 @@ public class PlayerController : MonoBehaviour
 
         if (_jumpAction.WasReleasedThisFrame() && _rb.linearVelocityY > 0.2 && !_boosted)
         {
-            _rb.linearVelocityY *= 0.5f;
+            _rb.linearVelocityY *= 0.3f;
         }
 
     }
