@@ -3,6 +3,7 @@ using System.Linq.Expressions;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Serialization;
+using System.Collections;
 
 public class PlayerController : MonoBehaviour
 {
@@ -40,6 +41,7 @@ public class PlayerController : MonoBehaviour
     public float attackCooldown = 0.2f;
     private bool _boosted = false;
     private bool _canAttack = true;
+    [SerializeField]private float impactTime = 0.1f;
     
     [Header("Slopes")]
     [SerializeField] private LayerMask groundLayer;
@@ -202,6 +204,7 @@ public class PlayerController : MonoBehaviour
         if (boostCount > 0)
         {
             _boosted = true;
+            StartCoroutine(Freeze(impactTime));
             _rb.linearVelocityY = boostForce;
             boostCount--;
             _launched = true;
@@ -222,6 +225,16 @@ public class PlayerController : MonoBehaviour
         
         _animator.SetFloat("velocity", _rb.linearVelocity.magnitude);
         _animator.SetBool("grounded", isGrounded);
+    }
+
+    IEnumerator Freeze(float seconds)
+    {
+        float previousTimeScale = Time.timeScale;
+        Time.timeScale = 0;
+        
+        yield return new WaitForSecondsRealtime(seconds);
+        
+        Time.timeScale = previousTimeScale;
     }
     
 }
