@@ -98,8 +98,18 @@ MonoBehaviour:
       m_Sprite: {fileID: -7763475090823894447, guid: 586f38dde0b2cad498455db25587db38, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -7763475090823894447, guid: 586f38dde0b2cad498455db25587db38, type: 3}
+    - m_Name: Slash_0
+      m_Hash: 813783381
+      m_Sprite: {fileID: 1739741509592697392, guid: 038d14055d3719546b16a9c870326e49, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1739741509592697392, guid: 038d14055d3719546b16a9c870326e49, type: 3}
+    - m_Name: Slash_1
+      m_Hash: 126249411
+      m_Sprite: {fileID: 8782052147921881315, guid: 038d14055d3719546b16a9c870326e49, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8782052147921881315, guid: 038d14055d3719546b16a9c870326e49, type: 3}
     m_FromMain: 0
-    m_EntryOverrideCount: 2
+    m_EntryOverrideCount: 4
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639334854076525226
+  m_ModificationHash: 639340114441213712
   m_Version: 1
