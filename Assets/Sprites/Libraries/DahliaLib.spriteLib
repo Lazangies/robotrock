@@ -111,6 +111,47 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: -1749930423, guid: ea38ba4c207007045ba5f52c77193c38, type: 3}
     m_FromMain: 0
     m_EntryOverrideCount: 4
+  - m_Name: Dahlia_Attack
+    m_Hash: 684296561
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Frame_1
+      m_Hash: 866257598
+      m_Sprite: {fileID: 2017647870243988662, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2017647870243988662, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+    - m_Name: Frame_2
+      m_Hash: 715873028
+      m_Sprite: {fileID: -388067229245634344, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -388067229245634344, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+    - m_Name: Frame_4
+      m_Hash: 63503921
+      m_Sprite: {fileID: 3204244620001397926, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3204244620001397926, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+    - m_Name: Frame_5
+      m_Hash: 886034087
+      m_Sprite: {fileID: -5846015612759848334, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5846015612759848334, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+    - m_Name: Frame_7
+      m_Hash: 448901003
+      m_Sprite: {fileID: 2922415619575029471, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2922415619575029471, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+    - m_Name: Frame_8
+      m_Hash: 176075290
+      m_Sprite: {fileID: 842293756083379618, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 842293756083379618, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+    - m_Name: Frame_9
+      m_Hash: 1031373452
+      m_Sprite: {fileID: -2558665879875165611, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2558665879875165611, guid: 11066a3146f42a942902b92f9013b926, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 7
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639330538997957948
+  m_ModificationHash: 639340942705797703
   m_Version: 1

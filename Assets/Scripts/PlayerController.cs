@@ -42,6 +42,7 @@ public class PlayerController : MonoBehaviour
     private bool _boosted = false;
     private bool _canAttack = true;
     [SerializeField]private float impactTime = 0.1f;
+    private bool _isAttacking;
     
     [Header("Slopes")]
     [SerializeField] private LayerMask groundLayer;
@@ -180,17 +181,36 @@ public class PlayerController : MonoBehaviour
     }
 
     private void Attack()
-    { 
+    {
         if (_attackAction.WasPressedThisFrame() && _canAttack)
         {
+            _isAttacking = true;
+            Debug.Log("no flip");
             float angle;
             if (Mathf.Abs(attackVector.x) > Mathf.Abs(attackVector.y))
             {
                 angle = attackVector.x > 0 ? 0f : 180f;
+                _animator.SetTrigger("attack_H");
+                if (attackVector.x > 0)
+                {
+                    _renderer.flipX = false;
+                }
+                else
+                {
+                    _renderer.flipX = true;
+                }
             }
             else
             {
                 angle = attackVector.y > 0 ? 90f : -90f;
+                if (attackVector.y > 0)
+                {
+                    _animator.SetTrigger("attack_U");
+                }
+                else
+                {
+                    _animator.SetTrigger("attack_D");
+                }
             }
             
             Instantiate(testBox, transform.position + new Vector3(attackVector.x, attackVector.y, 0), Quaternion.Euler(0, 0, angle), transform);
@@ -225,13 +245,25 @@ public class PlayerController : MonoBehaviour
     private void ResetAttack()
     {
         _canAttack = true;
+        _isAttacking = false;
+        Debug.Log("can flip");
     }
 
 
     private void SpriteControl()
     {
-        if (_rb.linearVelocityX != 0)
-            _renderer.flipX = _rb.linearVelocityX < 0;
+        if (_rb.linearVelocityX != 0 && !_isAttacking)
+        {
+            if (_rb.linearVelocityX < -0.1)
+            {
+                _renderer.flipX = true;
+            }
+            else if (_rb.linearVelocityX > 0.1)
+            {
+                _renderer.flipX = false;
+            }
+        }
+        
         
         _animator.SetFloat("velocity", _rb.linearVelocity.magnitude);
         _animator.SetBool("grounded", isGrounded);
