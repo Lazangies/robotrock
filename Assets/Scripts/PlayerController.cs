@@ -199,14 +199,24 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    public void AttackBoost()
+    //0 = Grounded horizontal attack, no boost
+    //1 = Air horizontal attack/Down attack, up boost
+    //2 = Upwards attack, down boost
+    public void AttackBoost(int boostType)
     {
-        if (boostCount > 0)
+        if (boostCount > 0 && boostType != 0)
         {
             _boosted = true;
             StartCoroutine(Freeze(impactTime));
-            _rb.linearVelocityY = boostForce;
-            boostCount--;
+            if (boostType == 1)
+            {
+                _rb.linearVelocityY = boostForce;
+                boostCount--;
+            }
+            else
+            {
+                _rb.linearVelocityY = -boostForce * 0.6f;
+            }
             _launched = true;
         }
         
