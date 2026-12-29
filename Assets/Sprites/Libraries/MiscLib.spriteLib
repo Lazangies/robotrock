@@ -110,6 +110,32 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: 8782052147921881315, guid: 038d14055d3719546b16a9c870326e49, type: 3}
     m_FromMain: 0
     m_EntryOverrideCount: 4
+  - m_Name: Bolt
+    m_Hash: 233984569
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: bolt_0
+      m_Hash: 376313454
+      m_Sprite: {fileID: -6659447077290792336, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6659447077290792336, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+    - m_Name: bolt_1
+      m_Hash: 560539384
+      m_Sprite: {fileID: 4562738803381455680, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4562738803381455680, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+    - m_Name: bolt_2
+      m_Hash: 945846082
+      m_Sprite: {fileID: 7389461531925188868, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7389461531925188868, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+    - m_Name: bolt_3
+      m_Hash: 258426836
+      m_Sprite: {fileID: -4819156964818486263, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4819156964818486263, guid: 004ccf98598013248ab2bbcebcfef426, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 4
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639340114441213712
+  m_ModificationHash: 639341834381518478
   m_Version: 1
